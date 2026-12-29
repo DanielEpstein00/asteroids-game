@@ -1,0 +1,19 @@
+body{
+    margin: 0;
+    background-color: #000000;
+    cursor: none;
+}
+
+canvas{
+    display: block;
+    margin: 0 auto;
+    background-color: #000000;
+}  
+
+#gameCanvas {
+    cursor: default;
+}
+
+#gameCanvas.Jogando{
+    cursor: none;
+}

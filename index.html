@@ -539,7 +539,7 @@
       if (ship.y < 0) ship.y = height; else if (ship.y > height) ship.y = 0;
       ship.angle = Math.atan2(mouse.y - ship.y, mouse.x - ship.x) + Math.PI / 2;
       if (mouse.down && now - lastShot >= 135) {
-        const vx = Math.sin(ship.angle) * 7, vy = -Math.cos(ship.angle) * 7;
+        const vx = Math.sin(ship.angle) * 26, vy = -Math.cos(ship.angle) * 26;
         shots.push({x:ship.x + vx * 2.8,y:ship.y + vy * 2.8,vx,vy});
         lastShot = now; sound("shot");
       }
